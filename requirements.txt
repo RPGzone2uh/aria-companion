@@ -1,0 +1,23 @@
+# Core AI
+ollama>=0.3.0
+
+# Memory & Learning
+chromadb>=0.5.0
+
+# UI - Companion window
+pygame>=2.5.0
+
+# Voice (optional, install when ready)
+# faster-whisper>=1.0.0
+# pyttsx3>=2.90
+
+# Tools - Web automation
+playwright>=1.44.0
+
+# Tools - Mouse/keyboard control
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+
+# Utilities
+python-dotenv>=1.0.0
+rich>=13.0.0
